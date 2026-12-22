@@ -87,7 +87,7 @@ jobs:
   # every executable contains all languages and picks one at runtime, so one build serves every package
   compile:
     needs: [ workflow_setup ]
-    runs-on: windows-latest # required for the MSVC toolchain
+    runs-on: windows-2022 # required for the MSVC toolchain
     strategy:
       fail-fast: false
       matrix:

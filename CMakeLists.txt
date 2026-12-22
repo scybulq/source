@@ -57,7 +57,15 @@ if(NOT DEFINED CMAKE_MSVC_DEBUG_INFORMATION_FORMAT)
     "$<$<CONFIG:Debug,RelWithDebInfo>:Embedded>")
 endif()
 
-add_compile_definitions(CINTERFACE XML_STATIC VFS_STATIC VFS_WITH_SLF VFS_WITH_7ZIP)
+add_compile_definitions(
+  WINVER=0x0601
+  _WIN32_WINNT=0x0601
+  CINTERFACE
+  XML_STATIC
+  VFS_STATIC
+  VFS_WITH_SLF
+  VFS_WITH_7ZIP
+)
 include_directories(
   "${CMAKE_SOURCE_DIR}/Ja2"
   "${CMAKE_SOURCE_DIR}/ext/VFS/include"

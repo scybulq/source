@@ -1,6 +1,9 @@
 name: build
 
 on:
+  push:
+    branches:
+      - '**'
   pull_request:
   # release.yml calls this workflow, which is how master, tags and manual runs
   # build. Keeping the release jobs out of here keeps them off the pull request

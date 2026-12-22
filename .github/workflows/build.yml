@@ -170,7 +170,7 @@ jobs:
           ctest --test-dir build --output-on-failure
       - name: Build
         run: |
-          cmake --build build/ -- -v
+          cmake --build build/
       - name: List build artifacts
         shell: bash
         run: |

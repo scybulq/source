@@ -110,5 +110,6 @@ elseif(MSVC)
     /wd4305  #     4 truncation from 'double' to 'float'
     /wd4150  #     4 delete of pointer to incomplete type, no destructor called
     /wd4838  #     0 narrowing conversion; inherited, quiet at /W4 RelWithDebInfo
+    /wd4127
   )
 endif()
